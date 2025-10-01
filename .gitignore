@@ -1,0 +1,17 @@
+# Environment and sensitive data
+.env
+
+# Virtual environment folder
+.venv/
+__pycache__/
+
+# Source documents folder
+archive/
+
+# Chroma vector store persistence folder
+vector_db/
+
+# Dependencies file (optional, but good practice to exclude lock files if generated)
+poetry.lock
+pip-wheel-metadata/
+.ipynb_checkpoints/
